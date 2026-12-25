@@ -1,21 +1,22 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kajal Gold Project | GEOFRONTIER</title>
+
 <style>
 :root{--navy:#101d32;--gold:#d6ad55;--white:#f5f6f8}
 *{box-sizing:border-box}
-body{margin:0;background:var(--navy);color:var(--white);font-family:Arial,Tahoma,sans-serif;line-height:1.7}
-header{padding:22px 8%;border-bottom:1px solid #344158;display:flex;justify-content:space-between;align-items:center}
+body{margin:0;background:var(--navy);color:var(--white);font-family:Arial,Tahoma,sans-serif;line-height:1.8}
+header{padding:20px 8%;border-bottom:1px solid #344158;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
 .logo{color:var(--gold);font-size:23px;font-weight:bold;letter-spacing:2px}
-nav a{color:white;text-decoration:none;margin-left:20px}
-.hero{padding:75px 8%;background:linear-gradient(90deg,#101d32,#26354b)}
-.hero h1{font-size:42px;color:var(--gold);margin:0}
-.hero p{max-width:750px;color:#d9dfeb}
-section{padding:45px 8%}
+nav a{color:white;text-decoration:none;margin:8px}
+.lang button{background:var(--gold);color:#101d32;border:0;padding:8px 14px;border-radius:6px;cursor:pointer;font-weight:bold;margin:3px}
+.hero{padding:65px 8%;background:linear-gradient(90deg,#101d32,#26354b)}
+.hero h1{font-size:40px;color:var(--gold);margin:0}
+.hero p{max-width:800px;color:#d9dfeb}
+section{padding:40px 8%}
 h2{color:var(--gold);font-size:27px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .card{background:#1b2b43;border:1px solid #34465f;border-radius:12px;padding:20px;overflow:hidden}
@@ -23,78 +24,94 @@ h2{color:var(--gold);font-size:27px}
 .card img{width:100%;height:auto;display:block;border-radius:8px;margin-top:12px}
 .note{border-left:3px solid var(--gold);padding-left:16px;color:#d5dce7}
 footer{text-align:center;padding:25px;border-top:1px solid #344158;color:#b8c2d1}
-@media(max-width:650px){.grid{grid-template-columns:1fr}.hero h1{font-size:32px}header{display:block}nav{margin-top:12px}nav a{margin-right:12px;margin-left:0}}
+.fa{display:none}
+body.fa{direction:rtl;text-align:right;font-family:Tahoma,Arial,sans-serif}
+body.fa .en{display:none}
+body.fa .fa{display:inline}
+body.fa .note{border-left:0;border-right:3px solid var(--gold);padding-left:0;padding-right:16px}
+body.fa nav a{margin:8px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.hero h1{font-size:30px}header{display:block}nav{margin:12px 0}}
 </style>
 </head>
-<body>
 
+<body>
 <header>
 <div class="logo">GEOFRONTIER</div>
 <nav>
-<a href="index.html">Home</a>
-<a href="#maps">Project Maps</a>
+<a href="index.html"><span class="en">Home</span><span class="fa">صفحه اصلی</span></a>
+<a href="#maps"><span class="en">Project Maps</span><span class="fa">نقشه‌های پروژه</span></a>
 </nav>
+<div class="lang">
+<button onclick="setLanguage('en')">English</button>
+<button onclick="setLanguage('fa')">فارسی</button>
+</div>
 </header>
 
 <div class="hero">
-<h1>Kajal Gold Exploration</h1>
-<p>Ardabil Province, Iran</p>
-<p>Field-based geophysical exploration involving magnetic surveying, MDB data acquisition, GPS positioning and GIS mapping.</p>
+<h1><span class="en">Kajal Gold Exploration</span><span class="fa">اکتشاف طلای کجال</span></h1>
+<p><span class="en">Ardabil Province, Iran</span><span class="fa">استان اردبیل، ایران</span></p>
+<p><span class="en">Field-based geophysical exploration involving magnetic surveying, MDB data acquisition, GPS positioning and GIS mapping.</span><span class="fa">اکتشافات ژئوفیزیکی میدانی شامل برداشت مغناطیس‌سنجی، برداشت داده‌های MDB، موقعیت‌یابی GPS و تهیه نقشه‌های GIS.</span></p>
 </div>
 
 <section>
-<h2>Project Overview</h2>
-<p>This project presents geophysical field investigations conducted in the Kajal area of Ardabil Province, Iran, with a focus on geological structures and mineral exploration targets.</p>
-<div class="note">Technical interpretations represent exploration indications and require geological, geochemical and field verification.</div>
+<h2><span class="en">Project Overview</span><span class="fa">معرفی پروژه</span></h2>
+<p><span class="en">This project presents geophysical field investigations conducted in the Kajal area of Ardabil Province, Iran, with a focus on geological structures and mineral exploration targets.</span><span class="fa">این پروژه شامل مطالعات ژئوفیزیکی میدانی در محدوده کجال استان اردبیل با تمرکز بر ساختارهای زمین‌شناسی و اهداف اکتشاف مواد معدنی است.</span></p>
+<div class="note"><span class="en">Technical interpretations represent exploration indications and require geological, geochemical and field verification.</span><span class="fa">تفسیرهای فنی بیانگر نشانه‌های اکتشافی هستند و به بررسی‌های زمین‌شناسی، ژئوشیمیایی و مطالعات تکمیلی میدانی نیاز دارند.</span></div>
 </section>
 
 <section id="maps">
-<h2>Maps & Field Documentation</h2>
-<p>Selected geophysical maps from the Kajal Gold Exploration Project.</p>
+<h2><span class="en">Maps & Field Documentation</span><span class="fa">نقشه‌ها و مستندات میدانی</span></h2>
+<p><span class="en">Selected geophysical maps from the Kajal Gold Exploration Project.</span><span class="fa">منتخبی از نقشه‌های ژئوفیزیکی پروژه اکتشاف طلای کجال.</span></p>
 
 <div class="grid">
 
 <div class="card">
 <h3>TDR Map — Kajal Gold Project</h3>
 <img src="kajal-tdr-map.jpg" alt="Kajal TDR Map">
-<p>Tilt Derivative map for structural boundary interpretation.</p>
+<p><span class="en">Tilt Derivative map for structural boundary interpretation.</span><span class="fa">نقشه مشتق تیلت برای تفسیر مرزهای ساختاری.</span></p>
 </div>
 
 <div class="card">
 <h3>RTP Map — Kajal Gold Project</h3>
 <img src="rtp.jpg" alt="Kajal RTP Map">
-<p>Reduced-to-Pole magnetic map for geophysical interpretation.</p>
- </div>
-<div class="card">
-<h3>First Order Vertical Derivative — Kajal Gold Project</h3>
-<img src="kajal-vertical-derivative.jpg" alt="Kajal First Order Vertical Derivative Map" style="width:100%;border-radius:10px;margin-top:15px;">
-<p>First-order vertical derivative magnetic map for interpretation of shallow geological structures and magnetic boundaries.</p>
-</div>
- 
+<p><span class="en">Reduced-to-Pole magnetic map for geophysical interpretation.</span><span class="fa">نقشه مغناطیسی انتقال به قطب برای تفسیر ژئوفیزیکی.</span></p>
 </div>
 
 <div class="card">
-<h3>Magnetic Survey</h3>
-<p>Ground magnetic data acquisition and anomaly interpretation.</p>
+<h3>First Order Vertical Derivative</h3>
+<img src="kajal-vertical-derivative.jpg" alt="Kajal First Order Vertical Derivative Map">
+<p><span class="en">First-order vertical derivative magnetic map for interpretation of shallow geological structures and magnetic boundaries.</span><span class="fa">نقشه مشتق قائم مرتبه اول مغناطیسی برای تفسیر ساختارهای زمین‌شناسی کم‌عمق و مرزهای مغناطیسی.</span></p>
 </div>
 
 <div class="card">
-<h3>MDB Survey</h3>
-<p>Field measurements, GPS positioning and profile documentation.</p>
+<h3><span class="en">Magnetic Survey</span><span class="fa">برداشت مغناطیس‌سنجی</span></h3>
+<p><span class="en">Ground magnetic data acquisition and anomaly interpretation.</span><span class="fa">برداشت داده‌های مغناطیسی زمینی و تفسیر ناهنجاری‌ها.</span></p>
+</div>
+
+<div class="card">
+<h3><span class="en">MDB Survey</span><span class="fa">برداشت MDB</span></h3>
+<p><span class="en">Field measurements, GPS positioning and profile documentation.</span><span class="fa">اندازه‌گیری‌های میدانی، موقعیت‌یابی GPS و مستندسازی پروفیل‌ها.</span></p>
 </div>
 
 </div>
 </section>
 
 <section>
-<h2>Scientific Team & Collaboration</h2>
-<p>GEOFRONTIER — Geophysical Exploration, Groundwater Investigation and GIS Services.</p>
-<p>Project team profiles and professional credentials will be published after verification.</p>
+<h2><span class="en">Scientific Team & Collaboration</span><span class="fa">تیم علمی و همکاری‌ها</span></h2>
+<p>GEOFRONTIER — <span class="en">Geophysical Exploration, Groundwater Investigation and GIS Services.</span><span class="fa">اکتشافات ژئوفیزیکی، مطالعات آب زیرزمینی و خدمات GIS.</span></p>
+<p><span class="en">Project team profiles and professional credentials will be published after verification.</span><span class="fa">سوابق اعضای تیم و مدارک حرفه‌ای پس از تأیید منتشر خواهند شد.</span></p>
 </section>
 
 <footer>
 © 2026 GEOFRONTIER | Exploring Earth. Discovering Resources.
 </footer>
+
+<script>
+function setLanguage(lang){
+document.body.classList.toggle('fa',lang==='fa');
+document.documentElement.lang=lang;
+}
+</script>
 
 </body>
 </html>
