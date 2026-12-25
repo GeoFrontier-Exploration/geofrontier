@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | GEOFRONTIER</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,Tahoma,sans-serif;
+background:#0b1724;
+color:#edf2f7;
+line-height:1.7;
+}
+header{
+text-align:center;
+padding:55px 20px 35px;
+background:#10263a;
+border-bottom:2px solid #c9a45c;
+}
+h1{color:#d8b66d;font-size:34px;margin:0}
+header p{color:#cbd5e1}
+nav{margin-top:20px}
+nav a{
+color:#e5c77e;
+text-decoration:none;
+margin:0 10px;
+}
+.container{max-width:850px;margin:40px auto;padding:20px}
+.card{
+background:#14283a;
+border:1px solid #294258;
+border-radius:12px;
+padding:25px;
+margin-bottom:20px;
+}
+h2{color:#e2bf72;margin-top:0}
+a{color:#e2bf72}
+.contact-item{margin:18px 0}
+.label{color:#9fb3c8;font-size:14px}
+.value{font-size:18px;direction:ltr;text-align:left;overflow-wrap:anywhere}
+footer{
+text-align:center;
+padding:25px;
+color:#9fb3c8;
+border-top:1px solid #294258;
+}
+button{
+background:#c9a45c;
+color:#102030;
+border:0;
+padding:10px 18px;
+border-radius:7px;
+cursor:pointer;
+font-weight:bold;
+}
+body.persian{direction:rtl;text-align:right}
+body.persian .value{direction:ltr;text-align:left}
+.fa{display:none}
+body.persian .en{display:none}
+body.persian span.fa{display:inline}
+</style>
+</head>
+<body>
+
+<header>
+<h1>GEOFRONTIER</h1>
+<p>
+<span class="en">Exploring Earth. Discovering Resources.</span>
+<span class="fa">کاوش زمین، کشف منابع</span>
+</p>
+<nav>
+<a href="index.html">Home / خانه</a>
+<a href="kajal.html">Projects / پروژه‌ها</a>
+<a href="contact.html">Contact / تماس</a>
+</nav>
+<br>
+<button onclick="setLanguage('en')">English</button>
+<button onclick="setLanguage('fa')">فارسی</button>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>
+<span class="en">Contact Us</span>
+<span class="fa">تماس با ما</span>
+</h2>
+<p>
+<span class="en">For geophysical surveys, groundwater exploration, mineral exploration, GIS mapping and international project cooperation, please contact us.</span>
+<span class="fa">برای همکاری در پروژه‌های ژئوفیزیک، اکتشاف آب زیرزمینی، اکتشاف مواد معدنی، نقشه‌برداری GIS و پروژه‌های بین‌المللی با ما در ارتباط باشید.</span>
+</p>
+</div>
+
+<div class="card">
+<h2>
+<span class="en">Email</span>
+<span class="fa">ایمیل</span>
+</h2>
+<div class="contact-item">
+<div class="label">Primary Email</div>
+<div class="value"><a href="mailto:vahidbe123@gmail.com">vahidbe123@gmail.com</a></div>
+</div>
+<div class="contact-item">
+<div class="label">Alternative Email</div>
+<div class="value"><a href="mailto:vbesharati8@gmail.com">vbesharati8@gmail.com</a></div>
+</div>
+</div>
+
+<div class="card">
+<h2>
+<span class="en">Phone & Messaging</span>
+<span class="fa">تلفن و پیام‌رسان‌ها</span>
+</h2>
+<div class="contact-item">
+<div class="label">Phone / WhatsApp / Telegram</div>
+<div class="value"><a href="tel:+989122855853">+989122855853</a></div>
+</div>
+<p>
+<span class="en">Available on WhatsApp and Telegram.</span>
+<span class="fa">از طریق واتساپ و تلگرام نیز در دسترس هستیم.</span>
+</p>
+</div>
+
+<div class="card">
+<h2>
+<span class="en">Professional Cooperation</span>
+<span class="fa">همکاری‌های تخصصی</span>
+</h2>
+<p>
+<span class="en">We welcome inquiries from exploration companies, engineering consultants, mining projects and international partners.</span>
+<span class="fa">از ارتباط شرکت‌های اکتشافی، مشاوران مهندسی، پروژه‌های معدنی و همکاران بین‌المللی استقبال می‌کنیم.</span>
+</p>
+</div>
+
+</div>
+
+<footer>
+GEOFRONTIER | Exploring Earth. Discovering Resources.
+</footer>
+
+<script>
+function setLanguage(lang){
+document.body.classList.toggle('persian',lang==='fa');
+document.documentElement.lang=lang;
+}
+</script>
+
+</body>
+</html>
