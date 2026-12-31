@@ -24,5 +24,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
+  <url>
+    <loc>https://geonexus-explore.github.io/geonex/Vahid_Besharati_International_Exploration_CV_Final.pdf</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
