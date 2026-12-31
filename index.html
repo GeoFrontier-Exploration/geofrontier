@@ -550,10 +550,32 @@ style="width:100%;padding:12px;margin:8px 0;">
 </p>
 
 <p>
-<label data-en="Project Type" data-fa="نوع پروژه">Project Type</label>
-<input type="text" name="project_type" required
-placeholder="Geophysics / Mining / Groundwater..."
+<label data-en="Required Services" data-fa="خدمات موردنیاز">
+Required Services
+</label>
+
+<select name="project_type" required
 style="width:100%;padding:12px;margin:8px 0;">
+
+<option value="" data-en="Select a Service" data-fa="انتخاب خدمات">
+Select a Service
+</option>
+
+<option value="Groundwater Exploration">Groundwater Exploration | اکتشاف آب زیرزمینی</option>
+<option value="Mineral Exploration">Mineral Exploration | اکتشاف مواد معدنی</option>
+<option value="Electrical Resistivity & ERT">Electrical Resistivity & ERT | ژئوالکتریک</option>
+<option value="Magnetic Survey">Magnetic Survey | مغناطیس‌سنجی</option>
+<option value="Induced Polarization (IP)">Induced Polarization (IP) | پلاریزاسیون القایی</option>
+<option value="Electromagnetic (EM)">Electromagnetic (EM) | الکترومغناطیس</option>
+<option value="Magnetotelluric (MT)">Magnetotelluric (MT) | مگنتوتلوریک</option>
+<option value="Seismic Survey">Seismic Survey | لرزه‌نگاری</option>
+<option value="Ground Penetrating Radar (GPR)">Ground Penetrating Radar (GPR) | رادار نفوذی زمین</option>
+<option value="Gravity Survey">Gravity Survey | گرانی‌سنجی</option>
+<option value="GIS & QGIS Mapping">GIS & QGIS Mapping | نقشه‌سازی GIS</option>
+<option value="Drilling Supervision">Drilling Supervision | نظارت بر حفاری</option>
+<option value="Other">Other | سایر خدمات</option>
+
+</select>
 </p>
 
 <p>
