@@ -13,4 +13,16 @@
     <priority>0.8</priority>
   </url>
 
+  <url>
+    <loc>https://geonexus-explore.github.io/geonex/dr-hashem-tabatabaei.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://geonexus-explore.github.io/geonex/vahid-besharati.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
 </urlset>
