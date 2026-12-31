@@ -561,19 +561,71 @@ style="width:100%;padding:12px;margin:8px 0;">
 Select a Service
 </option>
 
-<option value="Groundwater Exploration">Groundwater Exploration | اکتشاف آب زیرزمینی</option>
-<option value="Mineral Exploration">Mineral Exploration | اکتشاف مواد معدنی</option>
-<option value="Electrical Resistivity & ERT">Electrical Resistivity & ERT | ژئوالکتریک</option>
-<option value="Magnetic Survey">Magnetic Survey | مغناطیس‌سنجی</option>
-<option value="Induced Polarization (IP)">Induced Polarization (IP) | پلاریزاسیون القایی</option>
-<option value="Electromagnetic (EM)">Electromagnetic (EM) | الکترومغناطیس</option>
-<option value="Magnetotelluric (MT)">Magnetotelluric (MT) | مگنتوتلوریک</option>
-<option value="Seismic Survey">Seismic Survey | لرزه‌نگاری</option>
-<option value="Ground Penetrating Radar (GPR)">Ground Penetrating Radar (GPR) | رادار نفوذی زمین</option>
-<option value="Gravity Survey">Gravity Survey | گرانی‌سنجی</option>
-<option value="GIS & QGIS Mapping">GIS & QGIS Mapping | نقشه‌سازی GIS</option>
-<option value="Drilling Supervision">Drilling Supervision | نظارت بر حفاری</option>
-<option value="Other">Other | سایر خدمات</option>
+<option value="Groundwater Exploration"
+data-en="Groundwater Exploration"
+data-fa="اکتشاف آب زیرزمینی">
+Groundwater Exploration
+</option>
+<option value="Mineral Exploration"
+data-en="Mineral Exploration"
+data-fa="اکتشاف مواد معدنی">
+Mineral Exploration
+</option>
+<option value="Electrical Resistivity & ERT"
+data-en="Electrical Resistivity & ERT"
+data-fa="ژئوالکتریک">
+Electrical Resistivity & ERT
+</option>
+<option value="Magnetic Survey"
+data-en="Magnetic Survey"
+data-fa="مغناطیس‌سنجی">
+Magnetic Survey
+</option>
+<option value="Induced Polarization (IP)"
+data-en="Induced Polarization (IP)"
+data-fa="پلاریزاسیون القایی">
+Induced Polarization (IP)
+</option>
+<option value="Electromagnetic (EM)"
+data-en="Electromagnetic (EM)"
+data-fa="الکترومغناطیس">
+Electromagnetic (EM)
+</option>
+<option value="Magnetotelluric (MT)"
+data-en="Magnetotelluric (MT)"
+data-fa="مگنتوتلوریک">
+Magnetotelluric (MT)
+</option>
+<option value="Seismic Survey"
+data-en="Seismic Survey"
+data-fa="لرزه‌نگاری">
+Seismic Survey
+</option>
+<option value="Ground Penetrating Radar (GPR)"
+data-en="Ground Penetrating Radar (GPR)"
+data-fa="رادار نفوذی زمین">
+Ground Penetrating Radar (GPR)
+</option>
+<option value="Gravity Survey"
+data-en="Gravity Survey"
+data-fa="گرانی‌سنجی">
+Gravity Survey
+</option>
+<option value="GIS & QGIS Mapping"
+data-en="GIS & QGIS Mapping"
+data-fa="نقشه‌سازی GIS">
+GIS & QGIS Mapping
+</option>
+<option value="Drilling Supervision"
+data-en="Drilling Supervision"
+data-fa="نظارت بر حفاری">
+Drilling Supervision
+</option>
+<option value="Other"
+data-en="Other"
+data-fa="سایر خدمات">
+Other
+</option>
 
 </select>
 </p>
@@ -605,8 +657,7 @@ function toggleLang(){
  const fa=document.body.classList.toggle('fa');
  document.documentElement.lang=fa?'fa':'en';
  document.querySelectorAll('[data-en]').forEach(el=>{
- el.innerHTML=fa?el.dataset.fa:el.dataset.en;
- });
+el.textContent=fa?el.dataset.fa:el.dataset.en; });
  document.querySelector('.lang').textContent=fa?'English':'فارسی';
 }
 </script>
